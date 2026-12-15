@@ -59,7 +59,11 @@ lookup _InsertKashida {
 
 
 lookup _InsertKashidaBefore {
-  sub @RnoonLikeNarrow  by  absAutoKashida  @RnoonLikeNarrow;
+  sub @RnoonLikeNarrow  	by  absAutoKashida  @RnoonLikeNarrow;
+  sub @Tooth2w3wBelowMedi by	absAutoKashida	@Tooth2w3wBelowMedi;
+  sub @Tooth2wAboveMedi		by	absAutoKashida	@Tooth2wAboveMedi;
+  sub @Tooth2wwAboveMedi	by	absAutoKashida	@Tooth2wwAboveMedi;
+  sub @FehQaf2wAboveMedi	by	absAutoKashida	@FehQaf2wAboveMedi;
 } _InsertKashidaBefore;
 
 lookup _Insert2KashidasBefore {
